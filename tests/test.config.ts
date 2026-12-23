@@ -77,7 +77,7 @@ export const testConfig = {
     text: 'All Rights Are Reserved by Free For Charity a US 501c3 Non Profit',
     searchText: 'All Rights Are Reserved',
     linkUrl: 'https://freeforcharity.org',
-    linkText: 'https://freeforcharity.org',
+    linkText: 'Free For Charity',
   },
 
   /**
@@ -102,7 +102,7 @@ export const testConfig = {
    * Used in: tests/google-tag-manager.spec.ts
    */
   googleTagManager: {
-    id: 'GTM-TQ5H8HPR',
+    id: 'GTM-WVFCGPF2',
   },
 
   /**
